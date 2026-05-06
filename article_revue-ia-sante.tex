@@ -1,0 +1,136 @@
+% Rev AI-Santé modern article template
+
+\documentclass[twocolumn]{article}
+
+% --- Packages ---
+\usepackage[a4paper,margin=2cm]{geometry}   % Page layout
+\usepackage[utf8]{inputenc}                 % UTF-8 support
+\usepackage[T1]{fontenc}                    % Accents
+\usepackage{helvet}                         % Sans-serif font
+\renewcommand{\familydefault}{\sfdefault}   % Set default font to sans-serif
+\usepackage{microtype}                      % Better typography
+\usepackage{parskip}                        % Space between paragraphs
+\usepackage{multicol}                       % Multicolumn support
+\usepackage{titlesec}                       % Custom section titles
+\usepackage{fancyhdr}                       % Custom headers/footers
+\usepackage{graphicx}                       % Image support
+\usepackage{caption}                        % Better caption formatting
+\usepackage{authblk}                        % Author and affiliation
+\usepackage{hyperref}                       % Clickable links
+\usepackage{amsmath, amssymb}               % Math support
+\usepackage{tcolorbox}                      % Boxed environments
+\usepackage{listings}                       % Code listings
+\usepackage{xcolor}                         % Color support
+\usepackage{tikz}                           % Graphics
+\usepackage{titlepic}                       % Title pictures
+\usepackage{eso-pic}                        % Background images
+\usepackage{lipsum}                         % Dummy text
+
+% --- Listing Style ---
+\definecolor{codebg}{gray}{0.97}
+\definecolor{pykeyword}{rgb}{0,0,0.7}
+\definecolor{pystring}{rgb}{0.6,0,0}
+\definecolor{pycomment}{gray}{0.45}
+
+\lstset{
+  language        = Python,
+  backgroundcolor = \color{codebg},
+  basicstyle      = \ttfamily\small,
+  keywordstyle    = \color{pykeyword}\bfseries,
+  stringstyle     = \color{pystring},
+  commentstyle    = \color{pycomment}\itshape,
+  showstringspaces= false,
+  frame           = single,
+  breaklines      = true,
+  tabsize         = 4,
+  columns         = fullflexible
+}
+
+% --- Document ---
+\begin{document}
+
+\onecolumn
+\begin{titlepage}
+    \centering
+    \includegraphics[width=\textwidth]{baniere.png}\par\vspace{1cm}
+    
+    {\large \textbf{Type d'article} \par}
+    \vspace{1cm}
+    
+    {\LARGE\bfseries TITTE\par}
+    
+    \vspace{1cm}
+    
+    \begin{flushleft}
+    \textbf{Nom Prénom}\\
+    affiliation\\[1em]
+    \end{flushleft}
+    
+    \vfill
+    {\large \today\par}
+\vspace{0.5cm}
+\textbf{DOI~:} \href{https://doi.org/}{XX.XXXX/XXXX.XXXX.XXX}
+
+
+% --- Abstract Box ---
+\begin{tcolorbox}[
+    colback=gray!10,
+    colframe=gray!30,
+    boxrule=0.5pt,
+    arc=2mm,
+    width=\columnwidth,
+    before=\vspace{1em},
+    after=\vspace{1em}
+]
+\begin{abstract}
+Votre résumé ici. Résumez l’objectif, la méthode, les résultats principaux et les perspectives.
+\noindent
+
+\end{abstract}
+\end{tcolorbox}
+
+\textbf{Keywords:} 
+\end{titlepage}
+\titleformat{\section}{\large\bfseries\sffamily}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\normalsize\bfseries\sffamily}{\thesubsection.}{0.5em}{}
+
+% --- Header/footer ---
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{Revue de l’Intelligence Artificielle en Santé}
+\lhead{Rev AI-Santé}
+\cfoot{\thepage}
+
+% Switch to two-column layout after abstract
+\twocolumn
+
+\section{Introduction}
+
+\section{Méthodologie}
+
+\section{Résultats}
+
+\section{Discussion et Conclusion}
+
+
+\section*{Bibliographe}
+\begin{enumerate}
+    \item name \textit{title}, author, date.
+\end{enumerate}
+
+
+\section*{Déclarations}
+
+
+\section*{Financements}
+
+
+\section*{Déclaration de disponibilité des données}
+
+\section*{Droits d’auteur et licence}
+
+Ceci est un article en libre accès publié selon les termes de la licence \textit{Creative Commons Attribution - Pas d’Utilisation Commerciale - Pas de Modification} (CC BY-NC-ND), qui autorise l’utilisation et la distribution sur tout support, à condition que l’œuvre originale soit correctement citée, que l’usage soit non commercial et qu’aucune modification ou adaptation ne soit apportée.\\
+
+\noindent\copyright\ 2025 Les auteur·e·s. \textit{Revue de l'Intelligence Artificielle en Santé} pour le compte de la Société Française de l'Intelligence Artificielle Appliquée à la Santé.
+
+\end{document}
